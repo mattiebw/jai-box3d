@@ -1,0 +1,5 @@
+.build
+test.exe
+test.pdb
+box3d.dll
+!bin/windows/box3d.dll
